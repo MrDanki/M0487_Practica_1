@@ -13,6 +13,7 @@
     <?php
 
         $number = 5;
+        
     
         switch ($number){
             case 1:$number = 1;
